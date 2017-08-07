@@ -1,3 +1,6 @@
+## Meta
+* [Dynchan License (AGPL 3.0)](https://github.com/bunkerchan/dynchan/wiki/License)
+
 ## Entities
 ### Image Board (IB)
 * [Board](https://github.com/bunkerchan/dynchan/wiki/Entities-➠-Board)
