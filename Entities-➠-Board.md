@@ -21,3 +21,8 @@ Attributes
 * **`permitTor`** (*type*: boolean, *default*: true): defines whether the board permits access from the Tor network.
 * **`permitUser`** (*type*: boolean, *default*: true): defines whether the board permits access with User accounts.
 * **`permitTripCode`**
+
+### Temporal Lookup
+* **`created`** (*type*: date, *default*: now): the creation timestamp.
+* **`updated`** (*type*: date, *default*: now): the update timestamp.
+* **`deleted`** (*type*: date, *null*): the deletion timestamp.
