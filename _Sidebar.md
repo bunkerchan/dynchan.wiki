@@ -7,6 +7,11 @@ Project
 * [Translations](https://github.com/bunkerchan/dynchan/wiki/Translations)
 * [Dynchan License (AGPL 3.0)](https://github.com/bunkerchan/dynchan/wiki/License)
 
+Usage
+-----
+
+* [Configuration Variables and Flags]()
+
 Entities
 --------
 
