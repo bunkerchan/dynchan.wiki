@@ -1,8 +1,8 @@
-### Project and Collaboration
+## Project and Collaboration
 * [Translations](https://github.com/bunkerchan/dynchan/wiki/Translations)
 * [Dynchan License (AGPL 3.0)](https://github.com/bunkerchan/dynchan/wiki/License)
 
-### Entities
+## Entities
 #### Image Board (IB)
 * [Board](https://github.com/bunkerchan/dynchan/wiki/Entities-➠-Board)
 * [Banner](https://github.com/bunkerchan/dynchan/wiki/Entities-➠-Banner)
