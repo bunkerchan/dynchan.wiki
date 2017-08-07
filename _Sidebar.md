@@ -10,7 +10,7 @@ Project
 Usage
 -----
 
-* [Configuration Variables and Flags]()
+* [Configuration](https://github.com/bunkerchan/dynchan/wiki/Configuration-Variables-and-Flags)
 
 Entities
 --------
