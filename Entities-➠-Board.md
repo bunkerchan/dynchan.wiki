@@ -7,6 +7,10 @@ Attributes
 * **`parent`** (*type*: string): parent internationalized resource identifier of the board.
   * *note*: used for the community nesting feature of boards.
 
+### Display
+* **`title`** (*type*: string, *null*): optional display title of the board.
+* **`subtitle`** (*type*: string, *null*): optional display subtitle of the board.
+
 ### Ownership
 * **`founderID`** (*type*: number for SQL else UUID, *null*): optional reference to the founder of the board.
 * **`type`** (*type*: number): 
